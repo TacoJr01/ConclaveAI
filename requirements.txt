@@ -1,0 +1,15 @@
+# SAR Multi-Agent Audit System — Dependencies
+
+# Core LangGraph orchestration
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# Ollama integration (local LLMs)
+langchain-ollama>=0.2.0
+
+# Optional: rich terminal output for formatted reports
+rich>=13.0.0
+
+# Optional: HTTP client (used in health check)
+httpx>=0.27.0
